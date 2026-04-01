@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d657eeed7d1e8e42b2465f5f11e5796, type: 3}
+  m_Name: MonsterDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::MonsterDatabase
+  monsters:
+  - {fileID: 11400000, guid: 79ba49e4cbaad184f9e2f93531ac653b, type: 2}
+  - {fileID: 11400000, guid: f742938f4db150549be40ef123cfa42a, type: 2}
+  - {fileID: 11400000, guid: a2b2f3ebd47948247aedba35b003e90e, type: 2}
+  - {fileID: 11400000, guid: ae5045eadd7e71c4186cc79d5847ab29, type: 2}
+  - {fileID: 11400000, guid: f9cb67c4a25f7e946a2a468a983bcbe7, type: 2}
+  - {fileID: 11400000, guid: f4d9f20778a6346449a5b66888714059, type: 2}
+  - {fileID: 11400000, guid: fd7de6689251ce04ba17454e5157cdef, type: 2}
+  - {fileID: 11400000, guid: 56c98fd4edc7d7c40acbc48a3d3b3720, type: 2}
+  - {fileID: 11400000, guid: 8485c1c6f378fbf48b4d81f49d700538, type: 2}
+  - {fileID: 11400000, guid: 294101e44ced4e74b9710d0200e3206f, type: 2}
+  allMoves:
+  - {fileID: 11400000, guid: 51c267c176323274faa4a0560201b727, type: 2}
+  - {fileID: 11400000, guid: e8b02cbc20e53dd41ab112713eabb8ae, type: 2}
+  - {fileID: 11400000, guid: 9d1ab3dacdf2a934b94858e75233a977, type: 2}
+  - {fileID: 11400000, guid: 39df4a95340603d49b36e49790047588, type: 2}
+  - {fileID: 11400000, guid: dbc59c2f92e0b1c48a811df2a265c24b, type: 2}
+  - {fileID: 11400000, guid: 5e925a4c77babaf4dbd52944ab9cd8c8, type: 2}
+  - {fileID: 11400000, guid: e13f2b29a78395c49ba422f5248772ab, type: 2}
+  - {fileID: 11400000, guid: 53b6a0c1cefbc3340a030a481d15143e, type: 2}
+  - {fileID: 11400000, guid: 34adf9bb26b6c4448a2b3833801c1dda, type: 2}
+  - {fileID: 11400000, guid: b899cd0f59bfd9946890349093689c50, type: 2}
+  trainers: []
+  items: []
+  abilities: []
+  characters: []
+  tilesets: []
+  typeChart: {fileID: 0}
+  typeTable: {fileID: 11400000, guid: d97fc4971bcd39b4d932a7086aba46aa, type: 2}
+  eventCommands: []
+  gameSwitches: []
+  gameVariables: []

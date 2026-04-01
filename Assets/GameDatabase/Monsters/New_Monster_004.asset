@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: defb6ccfcb14df54092b4d1f72c5ca92, type: 3}
+  m_Name: New_Monster_004
+  m_EditorClassIdentifier: Assembly-CSharp::MonsterData
+  id: 4
+  monsterName: Sample Monster 004
+  type1: 2
+  type2: 0
+  abilities: []
+  baseStats:
+    hp: 48
+    attack: 52
+    defense: 52
+    spAttack: 68
+    spDefense: 68
+    speed: 48
+  learnableMoves:
+  - {fileID: 11400000, guid: 39df4a95340603d49b36e49790047588, type: 2}
+  levelUpMoves: []
+  evolutionTarget: {fileID: 0}
+  evolutionLevel: 0
+  evolutionItem: {fileID: 0}
+  experienceGrowthType: 1
+  icon: {fileID: 0}
+  sprite2D: {fileID: 0}
+  model3D: {fileID: 0}
